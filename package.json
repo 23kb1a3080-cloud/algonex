@@ -1,0 +1,18 @@
+{
+  "name": "algonexz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Algonexz — India's Next Generation Developer Ecosystem",
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "admin": "npm run dev --prefix admin",
+    "install:all": "npm install --prefix client && npm install --prefix server && npm install --prefix admin",
+    "dev": "concurrently \"npm run client\" \"npm run server\" \"npm run admin\"",
+    "build:client": "npm run build --prefix client",
+    "build:admin": "npm run build --prefix admin"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "🌐 Open Algonexz Website",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/client/src"
+    },
+    {
+      "name": "🔧 Open Admin Panel",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3001",
+      "webRoot": "${workspaceFolder}/admin/src"
+    },
+    {
+      "name": "⚙️ Debug Server (Node)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/server",
+      "program": "${workspaceFolder}/server/src/app.js",
+      "envFile": "${workspaceFolder}/server/.env",
+      "restart": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}

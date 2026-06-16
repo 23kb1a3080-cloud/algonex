@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+client/.next/
+client/out/
+
+# Build outputs
+admin/dist/
+server/dist/
+
+# Env files — never commit secrets
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Prisma generated migrations (keep schema, ignore auto-generated)
+server/prisma/migrations/
+
+# IDE — include launch.json for easy setup
+.idea/
