@@ -14,7 +14,7 @@ const certificateRoutes = require("./routes/certificateRoutes");
 const leaderboardRoutes = require("./routes/leaderboardRoutes");
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5001;
 
 // Security
 app.use(helmet());

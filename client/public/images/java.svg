@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" rx="24" fill="url(#grad3)" />
+  <rect x="24" y="24" width="272" height="132" rx="18" fill="#0f172a" opacity="0.86" />
+  <path d="M156 52c-18 16-22 32-8 44 12 10 28 2 26-10-1-8-8-14-15-17 6 0 15 1 18 11 3 12-8 20-16 20-16 0-24-20-10-35 8-9 18-10 29-8 8 2 19 7 30 18" fill="#f97316" opacity="0.95"/>
+  <text x="50%" y="78%" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Java</text>
+  <text x="50%" y="95%" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="14">Enterprise & backend development</text>
+</svg>

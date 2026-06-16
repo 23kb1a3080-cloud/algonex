@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" rx="24" fill="url(#grad4)" />
+  <rect x="24" y="24" width="272" height="132" rx="18" fill="#111827" opacity="0.86" />
+  <path d="M120 56c0-14 11-24 24-24h10c13 0 24 10 24 24v8h-34c-8 0-14 6-14 14v14h40c14 0 24 10 24 24v10c0 14-11 24-24 24h-10c-13 0-24-10-24-24v-8h34c8 0 14-6 14-14v-14h-40c-14 0-24-10-24-24v-10z" fill="#0ea5e9" opacity="0.95"/>
+  <path d="M200 124c0 14-11 24-24 24h-10c-13 0-24-10-24-24v-8h34c8 0 14-6 14-14v-14h-40c-14 0-24-10-24-24v-10c0-14 11-24 24-24h10c13 0 24 10 24 24v8h-34c-8 0-14 6-14 14v14h40c14 0 24 10 24 24v10z" fill="#facc15" opacity="0.95"/>
+  <text x="50%" y="78%" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Python</text>
+  <text x="50%" y="95%" text-anchor="middle" fill="#a7f3d0" font-family="Inter, sans-serif" font-size="14">Versatile scripting & data science</text>
+</svg>

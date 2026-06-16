@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" rx="24" fill="url(#grad2)" />
+  <rect x="24" y="24" width="272" height="132" rx="18" fill="#111827" opacity="0.86" />
+  <text x="50%" y="50%" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="56" font-weight="700">C++</text>
+  <text x="50%" y="78%" text-anchor="middle" fill="#93c5fd" font-family="Inter, sans-serif" font-size="18">OOP, STL & performance</text>
+</svg>

@@ -59,6 +59,8 @@ export default function CoursesPage() {
           </p>
         </motion.div>
 
+        
+
         {/* Filters */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
