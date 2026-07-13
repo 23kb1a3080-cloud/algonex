@@ -1,0 +1,235 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String
+  username      String    @unique
+  email         String    @unique
+  password      String?
+  avatar        String?
+  bio           String?
+  github        String?
+  linkedin      String?
+  role          String    @default("USER")
+  level         Int       @default(1)
+  xp            Int       @default(0)
+  streak        Int       @default(0)
+  lastActiveAt  DateTime  @default(now())
+  emailVerified Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  submissions     Submission[]
+  enrollments     Enrollment[]
+  hackathonEntries HackathonEntry[]
+  certificates    Certificate[]
+  badges          UserBadge[]
+  notifications   Notification[]
+
+  @@map("users")
+}
+
+
+
+model Course {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  thumbnail   String?
+  level       String   @default("BEGINNER")
+  price       Float    @default(0)
+  isPro       Boolean  @default(false)
+  published   Boolean  @default(false)
+  instructor  String
+  duration    String
+  tags        String   @default("[]")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  modules     Module[]
+  enrollments Enrollment[]
+
+  @@map("courses")
+}
+
+
+
+model Module {
+  id        String   @id @default(cuid())
+  title     String
+  order     Int
+  courseId  String
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  lessons   Lesson[]
+  createdAt DateTime @default(now())
+
+  @@map("modules")
+}
+
+model Lesson {
+  id          String   @id @default(cuid())
+  title       String
+  content     String
+  videoUrl    String?
+  duration    Int      @default(0)
+  order       Int
+  moduleId    String
+  module      Module   @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+
+  @@map("lessons")
+}
+
+model Enrollment {
+  id        String   @id @default(cuid())
+  userId    String
+  courseId  String
+  progress  Float    @default(0)
+  completed Boolean  @default(false)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, courseId])
+  @@map("enrollments")
+}
+
+model Problem {
+  id          String       @id @default(cuid())
+  title       String
+  slug        String       @unique
+  description String
+  difficulty  String
+  category    String
+  tags        String        @default("[]")
+  acceptance  Float        @default(0)
+  examples    String
+  constraints String        @default("[]")
+  starterCode String
+  solution    String?
+  xpReward    Int          @default(10)
+  published   Boolean      @default(true)
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  submissions Submission[]
+
+  @@map("problems")
+}
+
+
+
+model Submission {
+  id         String           @id @default(cuid())
+  userId     String
+  problemId  String
+  code       String
+  language   String
+  status     String           @default("PENDING")
+  runtime    Int?
+  memory     Int?
+  score      Int?
+  user       User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  problem    Problem          @relation(fields: [problemId], references: [id], onDelete: Cascade)
+  createdAt  DateTime         @default(now())
+
+  @@map("submissions")
+}
+
+
+
+model Hackathon {
+  id          String    @id @default(cuid())
+  title       String
+  theme       String
+  description String
+  prize       String
+  startDate   DateTime
+  endDate     DateTime
+  status      String          @default("UPCOMING")
+  maxTeamSize Int       @default(4)
+  tags        String    @default("[]")
+  banner      String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  entries HackathonEntry[]
+
+  @@map("hackathons")
+}
+
+
+
+model HackathonEntry {
+  id          String    @id @default(cuid())
+  hackathonId String
+  userId      String
+  teamName    String?
+  projectUrl  String?
+  repoUrl     String?
+  rank        Int?
+  hackathon   Hackathon @relation(fields: [hackathonId], references: [id], onDelete: Cascade)
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt   DateTime  @default(now())
+
+  @@unique([hackathonId, userId])
+  @@map("hackathon_entries")
+}
+
+model Certificate {
+  id          String   @id @default(cuid())
+  userId      String
+  title       String
+  issuedAt    DateTime @default(now())
+  expiresAt   DateTime?
+  credentialUrl String @unique
+  metadata    String?
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("certificates")
+}
+
+model Badge {
+  id          String      @id @default(cuid())
+  name        String      @unique
+  description String
+  icon        String
+  condition   String
+  xpBonus     Int         @default(0)
+  users       UserBadge[]
+
+  @@map("badges")
+}
+
+model UserBadge {
+  id       String   @id @default(cuid())
+  userId   String
+  badgeId  String
+  earnedAt DateTime @default(now())
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge    Badge    @relation(fields: [badgeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, badgeId])
+  @@map("user_badges")
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String
+  message   String
+  type      String
+  read      Boolean  @default(false)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@map("notifications")
+}
