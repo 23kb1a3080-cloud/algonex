@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Trophy, BookOpen, Zap, Bot, Award, Users, TrendingUp } from "lucide-react";
+import { Code2, Trophy, BookOpen, Zap, Award, Users, TrendingUp } from "lucide-react";
 
 const features = [
   {
@@ -24,13 +24,6 @@ const features = [
     description: "Monthly hackathons with real prize pools, industry mentors, and direct recruitment pipelines.",
     color: "from-orange-500 to-red-600",
     glow: "group-hover:shadow-[0_0_30px_rgba(249,115,22,0.3)]",
-  },
-  {
-    icon: Bot,
-    title: "AlgoBot AI Mentor",
-    description: "Personalized AI tutor that identifies your weak spots, suggests problems, and explains solutions step by step.",
-    color: "from-green-500 to-emerald-600",
-    glow: "group-hover:shadow-[0_0_30px_rgba(16,185,129,0.3)]",
   },
   {
     icon: Award,

@@ -23,7 +23,7 @@ const testimonials = [
   {
     name: "Rohan Gupta",
     role: "Full-Stack Dev at Razorpay",
-    text: "AlgoBot actually feels like a mentor. It figured out I was weak at DP and gave me a tailored 30-day plan. My rating jumped 400 points.",
+    text: "The code challenges here are top-notch. The browser-based IDE with instant feedback across 20+ languages made my daily practice so much easier.",
     rating: 5,
     avatar: "RG",
     gradient: "from-orange-500 to-red-600",

@@ -254,7 +254,6 @@ export default function DashboardPage() {
                   { label: "Continue DSA Course", href: "/courses/dsa", icon: BookOpen, color: "text-purple-400" },
                   { label: "Daily Challenge", href: "/challenges/daily", icon: Code2, color: "text-cyan-400" },
                   { label: "View Leaderboard", href: "/leaderboard", icon: Trophy, color: "text-yellow-400" },
-                  { label: "Ask AlgoBot", href: "/algobot", icon: Zap, color: "text-green-400" },
                 ].map((l) => (
                   <Link
                     key={l.label}

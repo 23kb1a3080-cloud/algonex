@@ -12,7 +12,6 @@ Algonexz is a full-stack developer education platform featuring:
 - 🎓 **Cinematic 3D Courses** — interactive learning with visualizations
 - 💻 **1200+ Code Challenges** — browser-based IDE, 20+ languages
 - ⚡ **Hackathons** — real prize pools, direct hiring pipeline
-- 🤖 **AlgoBot AI Mentor** — personalized learning paths
 - 🏆 **Gamified Leaderboard** — XP, streaks, badges
 - 🎖️ **Industry Certificates** — verified by 300+ companies
 - 👔 **Career Launchpad** — mock interviews, referrals, placements
@@ -141,7 +140,6 @@ docker-compose up
 | `/hackathons` | Hackathon listings |
 | `/leaderboard` | Global rankings |
 | `/dashboard` | User dashboard (XP, progress, badges) |
-| `/algobot` | AI mentor chat interface |
 | `/login` | Sign in (email + Google/GitHub OAuth) |
 | `/register` | Sign up |
 

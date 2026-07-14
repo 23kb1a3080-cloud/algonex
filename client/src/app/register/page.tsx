@@ -8,7 +8,6 @@ import { Eye, EyeOff, Code2, Github, ArrowRight, CheckCircle } from "lucide-reac
 const perks = [
   "Access 480+ free problems",
   "Daily coding challenges",
-  "AlgoBot AI mentor",
   "Compete in hackathons",
 ];
 

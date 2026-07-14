@@ -17,7 +17,6 @@ const links = {
   Resources: [
     { label: "Documentation", href: "/docs" },
     { label: "Community",     href: "/community" },
-    { label: "AlgoBot",       href: "/algobot" },
     { label: "Hiring Partners", href: "/hiring" },
   ],
   Legal: [
