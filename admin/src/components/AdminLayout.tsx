@@ -89,7 +89,7 @@ export default function AdminLayout() {
               </div>
               <div className="hidden md:block">
                 <p className="text-sm font-medium text-white">Admin</p>
-                <p className="text-xs text-gray-500">admin@algonexz.com</p>
+                <p className="text-xs text-gray-500">admin@stugen.com</p>
               </div>
             </div>
           </div>

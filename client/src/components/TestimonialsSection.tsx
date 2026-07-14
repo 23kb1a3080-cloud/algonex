@@ -7,7 +7,7 @@ const testimonials = [
   {
     name: "Aditya Verma",
     role: "SDE at Google India",
-    text: "Algonexz's DSA course helped me go from zero to cracking Google in 6 months. The visualizations make complex algorithms click instantly.",
+    text: "Stugen's DSA course helped me go from zero to cracking Google in 6 months. The visualizations make complex algorithms click instantly.",
     rating: 5,
     avatar: "AV",
     gradient: "from-purple-500 to-indigo-600",
@@ -69,7 +69,7 @@ export default function TestimonialsSection() {
             Developers Who <span className="gradient-text">Made It</span>
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto">
-            50,000+ developers trust Algonexz for their career growth. Here&apos;s what they say.
+            50,000+ developers trust Stugen for their career growth. Here&apos;s what they say.
           </p>
         </motion.div>
 

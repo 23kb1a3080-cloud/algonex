@@ -682,7 +682,7 @@ export default function AIMLCoursesPage() {
           </div>
           <div className="relative px-8 py-12 md:py-16 text-center">
             <h2 className="font-display font-bold text-3xl md:text-4xl text-white mb-4">Ready to Build the Future with AI?</h2>
-            <p className="text-white/80 text-lg max-w-2xl mx-auto mb-8">Join thousands of engineering students mastering AI & ML with Algonexz. Start free, build real projects, and get placement-ready.</p>
+            <p className="text-white/80 text-lg max-w-2xl mx-auto mb-8">Join thousands of engineering students mastering AI & ML with Stugen. Start free, build real projects, and get placement-ready.</p>
             <div className="flex items-center justify-center gap-4 flex-wrap">
               <Link href="/register" className="px-8 py-3.5 bg-white text-brand-primary text-sm font-bold rounded-xl hover:bg-white/90 transition-all shadow-lg">Get Started Free</Link>
               <Link href="/courses" className="px-8 py-3.5 bg-white/10 text-white text-sm font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all">Browse All Courses</Link>

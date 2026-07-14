@@ -4,12 +4,12 @@ import { Toaster } from "react-hot-toast";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Algonexz — Learn. Build. Compete. Get Certified.",
+  title: "Stugen — Learn. Build. Compete. Get Certified.",
   description:
     "India's Next Generation Developer Ecosystem. Master algorithms, compete in hackathons, earn certifications, and land your dream job.",
   keywords: ["coding", "algorithms", "hackathons", "developer", "India", "certifications"],
   openGraph: {
-    title: "Algonexz",
+    title: "Stugen",
     description: "India's Next Generation Developer Ecosystem",
     type: "website",
   },

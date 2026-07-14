@@ -90,7 +90,7 @@ app.use(
 );
 
 app.listen(PORT, () => {
-  console.log(`\n🚀 Algonexz — all services on http://localhost:${PORT}`);
+  console.log(`\n🚀 Stugen — all services on http://localhost:${PORT}`);
   console.log(`   Client  →  http://localhost:${PORT}/`);
   console.log(`   Admin   →  http://localhost:${PORT}/admin/`);
   console.log(`   API     →  http://localhost:${PORT}/api/`);

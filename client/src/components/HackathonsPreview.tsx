@@ -7,7 +7,7 @@ import { Zap, Calendar, Users, Trophy, ArrowRight } from "lucide-react";
 const hackathons = [
   {
     id: 1,
-    title: "AlgoNexz Season 3",
+    title: "Stugen Season 3",
     theme: "AI for Social Good",
     prize: "₹5,00,000",
     participants: 2400,

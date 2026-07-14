@@ -1,8 +1,8 @@
 {
-  "name": "algonexz",
+  "name": "stugen",
   "version": "1.0.0",
   "private": true,
-  "description": "Algonexz — India's Next Generation Developer Ecosystem",
+  "description": "Stugen — India's Next Generation Developer Ecosystem",
   "scripts": {
     "client": "npm run dev --prefix client",
     "server": "npm run dev --prefix server",

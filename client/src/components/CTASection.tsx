@@ -29,7 +29,7 @@ export default function CTASection() {
           </h2>
 
           <p className="text-gray-400 text-base max-w-xl mx-auto mb-10 leading-relaxed">
-            Join 50,000+ developers already levelling up on Algonexz.
+            Join 50,000+ developers already levelling up on Stugen.
             Free courses, daily challenges, and real career opportunities.
           </p>
 

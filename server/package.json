@@ -1,7 +1,7 @@
 {
-  "name": "algonexz-server",
+  "name": "stugen-server",
   "version": "1.0.0",
-  "description": "Algonexz Backend API",
+  "description": "Stugen Backend API",
   "main": "src/app.js",
   "scripts": {
     "dev": "nodemon src/app.js",

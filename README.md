@@ -1,4 +1,4 @@
-# Algonexz 🚀
+# Stugen 🚀
 
 **India's Next Generation Developer Ecosystem**
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-Algonexz is a full-stack developer education platform featuring:
+Stugen is a full-stack developer education platform featuring:
 - 🎓 **Cinematic 3D Courses** — interactive learning with visualizations
 - 💻 **1200+ Code Challenges** — browser-based IDE, 20+ languages
 - ⚡ **Hackathons** — real prize pools, direct hiring pipeline
@@ -21,7 +21,7 @@ Algonexz is a full-stack developer education platform featuring:
 ## Project Structure
 
 ```
-algonexz/
+stugen/
 ├── client/          # Next.js 15 frontend (port 3000)
 ├── server/          # Node.js + Express backend (port 5000)
 ├── admin/           # Vite + React admin panel (port 3001)
@@ -81,7 +81,7 @@ cp .env.example .env
 
 Minimum required in `server/.env`:
 ```env
-DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/algonexz"
+DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/stugen"
 JWT_SECRET=your_super_secret_key
 PORT=5000
 CLIENT_URL=http://localhost:3000
@@ -238,4 +238,4 @@ Use any PostgreSQL-compatible provider. Update `DATABASE_URL` accordingly.
 
 ## License
 
-MIT © 2026 Algonexz Technologies Pvt. Ltd.
+MIT © 2026 Stugen Technologies Pvt. Ltd.

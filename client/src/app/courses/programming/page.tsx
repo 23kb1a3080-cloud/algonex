@@ -841,7 +841,7 @@ export default function ProgrammingCoursesPage() {
               Ready to Start Your Coding Journey?
             </h2>
             <p className="text-white/80 text-lg max-w-2xl mx-auto mb-8">
-              Join thousands of engineering students mastering programming with Algonexz.
+              Join thousands of engineering students mastering programming with Stugen.
               Start with free courses and upgrade when you&apos;re ready.
             </p>
             <div className="flex items-center justify-center gap-4 flex-wrap">

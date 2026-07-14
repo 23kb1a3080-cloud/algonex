@@ -4,10 +4,10 @@ import { Plus, Zap, Calendar, Trophy, Users, Edit3, Trash2 } from "lucide-react"
 import toast from "react-hot-toast";
 
 const mockHackathons = [
-  { id: "1", title: "AlgoNexz Season 3 Hackathon", theme: "AI for Social Good", prize: "₹5,00,000", status: "LIVE", participants: 2400, startDate: "2026-06-10", endDate: "2026-06-25" },
+  { id: "1", title: "Stugen Season 3 Hackathon", theme: "AI for Social Good", prize: "₹5,00,000", status: "LIVE", participants: 2400, startDate: "2026-06-10", endDate: "2026-06-25" },
   { id: "2", title: "DevSprint — Open Source", theme: "Contribute to Open Source", prize: "₹1,50,000", status: "UPCOMING", participants: 980, startDate: "2026-07-01", endDate: "2026-07-15" },
   { id: "3", title: "FinTech Builders Challenge", theme: "Reimagine Digital Payments", prize: "₹3,00,000", status: "UPCOMING", participants: 1600, startDate: "2026-07-20", endDate: "2026-08-05" },
-  { id: "4", title: "AlgoNexz Season 2 Hackathon", theme: "HealthTech Innovation", prize: "₹4,00,000", status: "COMPLETED", participants: 3100, startDate: "2026-03-01", endDate: "2026-03-14" },
+  { id: "4", title: "Stugen Season 2 Hackathon", theme: "HealthTech Innovation", prize: "₹4,00,000", status: "COMPLETED", participants: 3100, startDate: "2026-03-01", endDate: "2026-03-14" },
 ];
 
 const statusColors: Record<string, string> = {

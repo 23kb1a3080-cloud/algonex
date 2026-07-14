@@ -7,7 +7,7 @@ import { Zap, Calendar, Users, Trophy, ArrowRight, Clock, Search } from "lucide-
 
 const hackathons = [
   {
-    id: 1, title: "AlgoNexz Season 3 Hackathon", theme: "AI for Social Good",
+    id: 1, title: "Stugen Season 3 Hackathon", theme: "AI for Social Good",
     description: "Build AI-powered solutions that make a real difference in society. Open to all developers — solo or team.",
     prize: "₹5,00,000", participants: 2400, daysLeft: 8, status: "live",
     tags: ["AI", "ML", "Web"], color: "from-purple-600 to-pink-700",
@@ -70,7 +70,7 @@ export default function HackathonsPage() {
           </h1>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Compete for real prize pools, connect with industry mentors, and land direct job offers through
-            Algonexz hackathons. Solo or team — everyone is welcome.
+            Stugen hackathons. Solo or team — everyone is welcome.
           </p>
 
           {/* Prize total */}

@@ -47,7 +47,7 @@ export default function Footer() {
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center">
                 <Code2 className="w-4 h-4 text-white" />
               </div>
-              <span className="font-display font-bold text-xl gradient-text">Algonexz</span>
+              <span className="font-display font-bold text-xl gradient-text">Stugen</span>
             </Link>
             <p className="text-sm text-gray-500 leading-relaxed mb-5">
               India&apos;s Next Generation Developer Ecosystem.
@@ -91,7 +91,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="border-t border-gray-200 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} Algonexz Technologies Pvt. Ltd. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Stugen Technologies Pvt. Ltd. All rights reserved.</p>
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
             <span>All systems operational</span>

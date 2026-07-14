@@ -39,7 +39,7 @@ export default function RegisterPage() {
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center shadow-glow-purple">
               <Code2 className="w-5 h-5 text-white" />
             </div>
-            <span className="font-display font-bold text-2xl gradient-text">Algonexz</span>
+            <span className="font-display font-bold text-2xl gradient-text">Stugen</span>
           </Link>
 
           <h1 className="font-display font-bold text-4xl text-white mb-4">

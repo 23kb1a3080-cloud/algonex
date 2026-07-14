@@ -90,7 +90,7 @@ export default function Navbar() {
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center shadow-glow-purple">
               <Code2 className="w-4 h-4 text-white" />
             </div>
-            <span className="font-display font-bold text-xl gradient-text">Algonexz</span>
+            <span className="font-display font-bold text-xl gradient-text">Stugen</span>
           </Link>
 
           {/* ── Desktop nav ── */}
